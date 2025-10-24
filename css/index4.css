@@ -1,0 +1,18 @@
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 8px;
+}
+
+td:nth-child(2n) {
+    background: #fcc2039a;
+    color: white;
+}
+
+td:nth-child(2n-1) {
+    background: #baf8e2;
+    color: white;
+}

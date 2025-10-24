@@ -1,0 +1,117 @@
+:root {
+    --golgeRengi: rgb(216, 101, 24);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background: red;
+    height: 70px;
+    width: 100%;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+ul.yaslaKapsayici {
+    float: right;
+    display: flex;
+    position: relative;
+    bottom: 25px;
+}
+
+ul.yaslaKapsayici li {
+    list-style: none;
+}
+    
+ul.yaslaKapsayici li a {
+    margin-right: 30px;
+}
+ul.yaslaKapsayici li a i {
+    margin-right: 5px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+nav a.active {
+    color: yellow;
+}
+
+footer i {
+    width: 40px!important;
+    height: 40px;
+    color: white;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+footer i:hover {
+    z-index: 30;
+}
+
+footer i:hover {
+    background: var(--hover-color);
+    color: white;
+}
+
+/* 2. Örnek */
+.clear-both {
+    clear: both;
+}
+
+main div {
+    border: 1px solid var(--golgeRengi);
+    box-shadow: 2px 2px 5px var(--golgeRengi);
+    padding: 10px;
+    border-radius: 2em;
+    margin-bottom: 20px;
+    display: block;
+}
+
+main div img {
+    border-radius: 2em;
+    box-shadow: 2px 2px 5px var(--golgeRengi);
+}
+
+div.solTaraf {
+    float: left;
+    height: 15em;
+}
+
+div.solTaraf:has(span) {
+    width: 970px;
+}
+
+div.solTaraf:not(:has(span)) {
+    width: 330px;
+}
+
+main div span {
+    float: right;
+    position: relative;
+    width: 65%;
+    top: 10px;
+    right: 20px;
+}
+
+div.sagTaraf {
+    width: 350px;
+    height: 15em;
+    float: right;
+    padding: 20px 0px 0px 25px;
+    margin-right: 13vh;
+}
+
+div.sagTaraf:has(span) {
+    float: left;
+    margin-left: 20px;
+    padding: 20px 0px 0px 25px;
+    width: 69%;
+}

@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Edu+QLD+Hand:wght@400..700&family=Sriracha&display=swap');
+
+:root {
+    --renk1: #705CBA;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    background: black;
+    color: white;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+nav h1 {
+    margin-right: auto;
+    font-family: "Edu QLD Hand", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    list-style: none;
+}
+
+nav a {
+    transition: transform .3s ease-out;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-family: "Afacad Flux", sans-serif;
+    font-optical-sizing: auto;
+}
+
+nav a:hover {
+    transform: translate(0, -5px);
+}
+
+nav li {
+    position: relative;
+}
+
+nav li::after {
+    content: "";
+    background: var(--renk1);
+    width: 0;
+    height: 2px;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+}
+
+nav li:hover::after {
+    width: 100%;
+    transition: width 300.5ms ease;
+}
+
+section {
+    width: 100%;
+    height: 15rem;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    height: auto;
+}
+
+section.hero {
+    display: inline-block;
+    margin: 0 auto;
+    background: var(--renk1);
+    text-align: center;
+    height: 40vh;
+    padding: 4rem 2rem;
+}
+
+section.hero div {
+    margin-top: 30px;
+}
+
+section.hero h2, nav h1 {
+    font-family: "Sriracha", cursive;
+}
+
+section.hero p {
+    color: white;
+    margin-top: 0.5rem;
+}
+
+section.hero a {
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    text-transform: uppercase;
+}
+
+section.hero a:hover {
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+section.hero a:first-child {
+    background: rgb(98, 215, 3);
+    color: white;
+}
+
+section.hero a:hover:last-child {
+    background: var(--renk1);
+    color: white;
+}
+
+section.hero a:last-child {
+    background: var(--renk1);
+    color: white;
+    margin-left: 1rem;
+    border: 1px solid white;
+}
+
+section#hakkimda {
+    display: inline-block;
+}
+
+section#hakkimda h2:has(+ aside) {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+section#hakkimda aside{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+section#hakkimda div{
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+section#hakkimda div:first-child {
+    background: #ddd;
+    padding: 2rem;
+    width: 60%;
+    margin-left: auto;
+    margin-right: 1rem;
+}
+
+section#hakkimda div:first-child p {
+    margin: 1rem 0px;
+}
+
+section#hakkimda div:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(325deg,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 300px;
+    height: 220px;
+    position: relative;
+}
+
+section#hakkimda div:last-child::before {
+    content: "5+ Yıl";
+    font-size: 1.5rem;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 0.2rem;
+    background: rgb(98, 215, 3);
+}
