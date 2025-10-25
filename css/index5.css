@@ -2,6 +2,7 @@
 
 :root {
     --renk1: #705CBA;
+    --renk2: linear-gradient(325deg,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
 }
 
 * {
@@ -75,7 +76,6 @@ nav li:hover::after {
 section {
     width: 100%;
     height: 15rem;
-    border: 1px solid black;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -90,6 +90,27 @@ section.hero {
     text-align: center;
     height: 40vh;
     padding: 4rem 2rem;
+    overflow: hidden;
+    position: relative;
+}
+
+section.hero::before, section.hero::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+section.hero::before {
+    left: -100px;
+    bottom: -100px;
+}
+
+section.hero::after {
+    top: -100px;
+    right: -100px;
 }
 
 section.hero div {
@@ -152,6 +173,10 @@ section#hakkimda div{
     border-radius: 1rem;
 }
 
+section#hakkimda div:hover {
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
 section#hakkimda div:first-child {
     background: #ddd;
     padding: 2rem;
@@ -168,7 +193,7 @@ section#hakkimda div:last-child {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(325deg,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    background: var(--renk2);
     color: white;
     padding: 2rem;
     border-radius: 1rem;
@@ -182,8 +207,78 @@ section#hakkimda div:last-child::before {
     font-size: 1.5rem;
     font-weight: bold;
     position: absolute;
-    top: 10px;
+    font-size: 0.6rem;
+    top: 15px;
     right: 10px;
-    padding: 0.2rem;
+    rotate: -20deg;
+    padding: 0.5rem;
+    border-radius: 2rem;
     background: rgb(98, 215, 3);
+}
+
+section#projeler {
+    background: #ddd;
+    display: inline-block;
+    text-align: center;
+}
+
+section#projeler small {
+    color: #555;
+    display: block;
+    margin-top: 1rem;
+    font-style: italic;
+    font-weight: bold;
+}
+
+section#projeler aside {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+section#projeler aside > div {
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+section#projeler aside > div:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+section#projeler aside > div.yeni::before {
+    content: "Yeni";
+    font-size: 1.5rem;
+    font-weight: bold;
+    position: absolute;
+    font-size: 0.6rem;
+    top: 15px;
+    right: 10px;
+    padding: 0.5rem;
+    border-radius: 2rem;
+    color: white;
+    background: rgb(215, 3, 3);
+}
+
+section#projeler aside > div > .img {
+    width: 100%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    background: var(--renk2);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+section#projeler aside > div > *:not(.img) {
+    padding: 0.5rem;
+    margin: 1rem;
+    text-align: left;
 }
